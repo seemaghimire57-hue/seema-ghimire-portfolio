@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Orbitron", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-bg: #0A0F1C;
+  --color-brand-card: #111827;
+  --color-brand-accent: #00F2FF; /* Cyan/Electric Blue */
+  --color-brand-secondary: #9D00FF; /* Purple */
+  --color-brand-neon-green: #39FF14;
+
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  --animate-spin-slow: spin-slow 8s linear infinite;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-gray-200 font-sans antialiased selection:bg-brand-accent/30;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-brand-card/80 backdrop-blur-xl border border-white/5 rounded-3xl;
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 15px currentColor;
+  }
+  
+  .neon-border {
+    @apply border-brand-accent/30 hover:border-brand-accent transition-colors duration-300;
+    box-shadow: inset 0 0 15px rgba(0, 242, 255, 0.05);
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px currentColor;
+  }
+}
+
+.grid-pattern, .circuit-bg {
+  background-image: 
+    linear-gradient(to right, rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
