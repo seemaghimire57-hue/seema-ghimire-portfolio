@@ -261,7 +261,7 @@ export default function App() {
                 <div className="w-40 h-40 rounded-full border-2 border-brand-accent p-1 shadow-[0_0_25px_rgba(0,242,255,0.3)] group-hover:shadow-[0_0_40px_rgba(0,242,255,0.5)] transition-all">
                   <div className="w-full h-full rounded-full bg-gradient-to-br from-brand-accent/20 to-brand-secondary/20 overflow-hidden neon-border">
                     <img 
-                      src="https://i.postimg.cc/tX0L6LxG/image.jpg" 
+                      src="https://i.postimg.cc/yYWpwzDS/image.jpg" 
                       alt="Seema Ghimire"
                       className="w-full h-full object-cover grayscale brightness-90 hover:grayscale-0 transition-all duration-700"
                       referrerPolicy="no-referrer"
